@@ -8,7 +8,7 @@
     "build": "vite build"
   },
   "dependencies": {
-    "pocketbase": "^0.25.0"
+    "pocketbase": "^0.29.0"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.1.0",
