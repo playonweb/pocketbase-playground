@@ -4,7 +4,13 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "setup": "./scripts/setup.sh && npm install",
+    "dev": "./pocketbase serve --http=127.0.0.1:8090",
+    "dev:frontend": "cd frontend && npm install && npm run dev",
+    "migrate": "./pocketbase migrate up",
+    "stress-test": "npx tsx scripts/stress_test.ts",
+    "test": "npx tsx scripts/stress_test.ts",
+    "build:single-binary": "cd frontend && npm install && npm run build"
   },
   "repository": {
     "type": "git",
