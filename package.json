@@ -1,0 +1,27 @@
+{
+  "name": "pocketbase-playground",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/playonweb/pocketbase-playground.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/playonweb/pocketbase-playground/issues"
+  },
+  "homepage": "https://github.com/playonweb/pocketbase-playground#readme",
+  "dependencies": {
+    "pocketbase": "^0.29.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}
